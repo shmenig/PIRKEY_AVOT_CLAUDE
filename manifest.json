@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "שינון מסכת אבות בע\"פ",
+  "short_name": "שינון אבות",
+  "description": "שינון מסכת אבות בעל פה: לימוד בחלקים, מבחן שליפה, חזרות מרווחות ומעקב התקדמות — גם אופליין",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "he",
+  "background_color": "#eceee8",
+  "theme_color": "#0f5c55",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
